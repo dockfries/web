@@ -5,7 +5,7 @@ description: Bu geri çağırma bir aracın siren durumu değiştiğinde çağr�
 tags: ["vehicle"]
 ---
 
-<VersionWarnTR name='callback' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 
 ## Açıklama
 

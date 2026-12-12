@@ -5,7 +5,7 @@ description: Ова повратна функција се позива за с�
 tags: ["player"]
 ---
 
-<VersionWarnSR name='повратна функција' version='omp v1.3.1.2748' />
+<VersionWarn name='callback' version='omp v1.3.1.2748' />
 
 ## Опис
 

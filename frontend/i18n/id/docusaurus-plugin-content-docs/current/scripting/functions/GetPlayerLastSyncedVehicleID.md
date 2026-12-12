@@ -5,7 +5,7 @@ description: Gets the player's last synced vehicle ID.
 tags: ["player", "vehicle"]
 ---
 
-<VersionWarnID version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 :::warning
 

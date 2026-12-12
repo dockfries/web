@@ -38,7 +38,7 @@ public OnPlayerConnect(playerid)
 
 ## Conviene saber
 
-<NoteNPCCallbacksES />
+<NoteNPCCallbacks />
 
 ## Funciones Relacionadas
 

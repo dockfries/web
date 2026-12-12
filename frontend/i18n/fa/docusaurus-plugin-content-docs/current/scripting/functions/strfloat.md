@@ -5,7 +5,7 @@ description: تبدیل یک رشته به عدد اعشاری.
 tags: ["string", "floating-point"]
 ---
 
-<VersionWarnFA version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## توضیحات
 

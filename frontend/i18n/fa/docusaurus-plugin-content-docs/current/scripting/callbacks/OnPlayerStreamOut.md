@@ -32,7 +32,7 @@ public OnPlayerStreamOut(playerid, forplayerid)
 
 ## خوب است بدانید
 
-<NoteNPCCallbacksFA />
+<NoteNPCCallbacks />
 
 :::warning
 

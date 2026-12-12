@@ -31,7 +31,7 @@ public OnPlayerStreamIn(playerid, forplayerid)
 
 ## Conviene saber
 
-<NoteNPCCallbacksES />
+<NoteNPCCallbacks />
 
 ## Funciones Relacionadas
 

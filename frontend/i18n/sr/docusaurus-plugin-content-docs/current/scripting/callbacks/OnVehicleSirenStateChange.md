@@ -5,7 +5,7 @@ description: Ова повратна функција се позива када
 tags: ["vehicle"]
 ---
 
-<VersionWarnSR name='повратна функција' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 
 ## Опис
 

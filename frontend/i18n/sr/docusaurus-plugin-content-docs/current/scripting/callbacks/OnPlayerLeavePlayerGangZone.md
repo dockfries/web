@@ -5,7 +5,7 @@ description: Ова повратна функција се позива када
 tags: ["player", "gangzone"]
 ---
 
-<VersionWarnSR version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## Опис
 

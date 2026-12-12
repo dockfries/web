@@ -44,7 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## Conviene saber
 
-<NoteNPCCallbacksES />
+<NoteNPCCallbacks />
 
 ## Callbacks Relacionados
 

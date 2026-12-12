@@ -5,7 +5,7 @@ description: Ова функција се позива када играч уђ�
 tags: ["player", "gangzone"]
 ---
 
-<VersionWarnSR name='повратна функција' version='omp v1.1.0.2612' />
+<VersionWarn name='callback' version='omp v1.1.0.2612' />
 
 ## Опис
 

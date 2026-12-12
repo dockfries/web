@@ -38,7 +38,7 @@ public OnPlayerEnterCheckpoint(playerid)
 
 ## خوب است بدانید
 
-<NoteNPCCallbacksFA />
+<NoteNPCCallbacks />
 
 ## کالبک‌های مرتبط
 

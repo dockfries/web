@@ -32,7 +32,7 @@ public OnPlayerStreamIn(playerid, forplayerid)
 
 ## خوب است بدانید
 
-<NoteNPCCallbacksFA />
+<NoteNPCCallbacks />
 
 ## کالبک‌های مرتبط
 

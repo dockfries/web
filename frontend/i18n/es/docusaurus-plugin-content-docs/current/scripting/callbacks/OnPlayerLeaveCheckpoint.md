@@ -28,7 +28,7 @@ public OnPlayerLeaveCheckpoint(playerid)
 
 ## Conviene saber
 
-<NoteNPCCallbacksES />
+<NoteNPCCallbacks />
 
 ## Callbacks Relacionados
 

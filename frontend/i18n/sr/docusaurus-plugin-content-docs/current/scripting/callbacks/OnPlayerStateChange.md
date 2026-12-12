@@ -35,7 +35,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 
 ## Добро је знати
 
-<NoteNPCCallbacksSR />
+<NoteNPCCallbacks />
 
 ## Повезане повратне функције
 

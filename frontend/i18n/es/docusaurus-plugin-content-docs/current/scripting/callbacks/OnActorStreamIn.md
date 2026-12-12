@@ -4,7 +4,7 @@ description: Este callback se llama cuando un actor es cargado (se hace visible)
 tags: ["actor"]
 ---
 
-<VersionWarnES name='callback' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 
 ## Descripción
 
@@ -33,7 +33,7 @@ public OnActorStreamIn(actorid, forplayerid)
 
 ## Conviene saber
 
-<NoteNPCCallbacksES />
+<NoteNPCCallbacks />
 
 ## Funciones Relacionadas
 

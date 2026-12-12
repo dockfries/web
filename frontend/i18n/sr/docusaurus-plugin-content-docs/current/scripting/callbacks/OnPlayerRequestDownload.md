@@ -5,7 +5,7 @@ description: Ова повратна функција се позива када
 tags: ["player"]
 ---
 
-<VersionWarnSR name='повратна функција' version='SA-MP 0.3.DL R1' />
+<VersionWarn name='callback' version='SA-MP 0.3.DL R1' />
 
 ## Опис
 

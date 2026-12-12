@@ -35,7 +35,7 @@ public OnPlayerStateChange(playerid, PLAYER_STATE:newstate, PLAYER_STATE:oldstat
 
 ## خوب است بدانید
 
-<NoteNPCCallbacksFA />
+<NoteNPCCallbacks />
 
 ## کالبک‌های مرتبط
 

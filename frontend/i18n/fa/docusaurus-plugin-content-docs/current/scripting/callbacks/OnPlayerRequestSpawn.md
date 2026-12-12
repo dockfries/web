@@ -33,7 +33,7 @@ public OnPlayerRequestSpawn(playerid)
 
 ## خوب است بدانید
 
-<NoteNPCCallbacksFA />
+<NoteNPCCallbacks />
 
 :::tip
 

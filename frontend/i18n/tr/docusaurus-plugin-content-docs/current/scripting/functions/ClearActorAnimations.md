@@ -5,7 +5,7 @@ description: Aktörün animasyonunu durdurma.
 tags: ["actor"]
 ---
 
-<VersionWarnTR version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## Açıklama
 

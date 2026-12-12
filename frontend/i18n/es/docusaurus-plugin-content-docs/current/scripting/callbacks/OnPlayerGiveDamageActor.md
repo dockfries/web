@@ -4,7 +4,7 @@ description: Este callback se llama cuando un jugador le hace daño a un actor.
 tags: ["player", "actor"]
 ---
 
-<VersionWarnES name='callback' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 
 ## Descripción
 

@@ -78,7 +78,7 @@ public OnPlayerUpdate(playerid)
 
 ## Conviene saber
 
-<NoteNPCCallbacksES />
+<NoteNPCCallbacks />
 
 :::warning
 

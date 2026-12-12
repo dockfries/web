@@ -38,7 +38,7 @@ public OnPlayerRequestSpawn(playerid)
 
 ## Conviene saber
 
-<NoteNPCCallbacksES />
+<NoteNPCCallbacks />
 
 :::tip
 

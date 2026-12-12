@@ -31,7 +31,7 @@ public OnVehicleStreamIn(vehicleid, forplayerid)
 
 ## Conviene saber
 
-<NoteNPCCallbacksES />
+<NoteNPCCallbacks />
 
 ## Callbacks Relacionados
 

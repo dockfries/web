@@ -29,7 +29,7 @@ public OnPlayerLeaveRaceCheckpoint(playerid)
 
 ## Добро је знати
 
-<NoteNPCCallbacksSR />
+<NoteNPCCallbacks />
 
 ## Повезане повратне функције
 

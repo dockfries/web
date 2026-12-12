@@ -37,7 +37,7 @@ public OnPlayerText(playerid, text[])
 
 ## Conviene saber
 
-<NoteNPCCallbacksES />
+<NoteNPCCallbacks />
 
 ## Callbacks Relacionados
 

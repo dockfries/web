@@ -4,7 +4,7 @@ description: Este callback se llama cuando un actor se deja de cargar (se hace i
 tags: ["actor"]
 ---
 
-<VersionWarnES name='callback' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 
 ## Descripción
 
@@ -33,7 +33,7 @@ public OnActorStreamOut(actorid, forplayerid)
 
 ## Conviene saber
 
-<NoteNPCCallbacksES />
+<NoteNPCCallbacks />
 
 ## Funciones Relacionadas
 

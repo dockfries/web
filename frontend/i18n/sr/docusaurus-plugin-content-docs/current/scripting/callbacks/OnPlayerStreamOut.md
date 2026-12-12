@@ -32,7 +32,7 @@ public OnPlayerStreamOut(playerid, forplayerid)
 
 ## Добро је знати
 
-<NoteNPCCallbacksSR />
+<NoteNPCCallbacks />
 
 :::warning
 

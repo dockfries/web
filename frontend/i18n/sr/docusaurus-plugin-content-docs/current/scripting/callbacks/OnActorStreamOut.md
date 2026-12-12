@@ -5,7 +5,7 @@ description: Ова повратна функција је позван када
 tags: ["actor"]
 ---
 
-<VersionWarnSR name='повратна функција' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 
 ## Опис
 
@@ -34,7 +34,7 @@ public OnActorStreamOut(actorid, forplayerid)
 
 ## Добро је знати
 
-<NoteNPCCallbacksSR />
+<NoteNPCCallbacks />
 
 ## Повезане функције
 

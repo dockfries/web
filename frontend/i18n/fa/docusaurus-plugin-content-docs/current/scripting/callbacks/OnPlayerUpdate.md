@@ -87,7 +87,7 @@ public OnPlayerUpdate(playerid)
 
 ## خوب است بدانید
 
-<NoteNPCCallbacksFA />
+<NoteNPCCallbacks />
 
 :::warning
 

@@ -5,7 +5,7 @@ description: Aktörlere animasyon yaptırma.
 tags: ["actor", "animation"]
 ---
 
-<VersionWarnTR version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## Açıklama
 

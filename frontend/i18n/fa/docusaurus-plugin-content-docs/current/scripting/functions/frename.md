@@ -5,7 +5,7 @@ description: تغییر نام فایل.
 tags: ["file management"]
 ---
 
-<VersionWarnFA version='omp v1.1.0.2612' />
+<VersionWarn version='omp v1.1.0.2612' />
 
 ## توضیحات
 

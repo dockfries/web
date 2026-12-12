@@ -33,7 +33,7 @@ public OnPlayerRequestSpawn(playerid)
 
 ## Добро је знати
 
-<NoteNPCCallbacksSR />
+<NoteNPCCallbacks />
 
 :::tip
 

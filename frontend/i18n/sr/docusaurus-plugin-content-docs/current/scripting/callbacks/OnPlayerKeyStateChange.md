@@ -22,7 +22,7 @@ tags: ["player"]
 
 ## Добро је знати
 
-<NoteNPCCallbacksSR />
+<NoteNPCCallbacks />
 
 :::tip
 

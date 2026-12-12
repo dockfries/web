@@ -88,7 +88,7 @@ public OnPlayerUpdate(playerid)
 
 ## Добро је знати
 
-<NoteNPCCallbacksSR />
+<NoteNPCCallbacks />
 
 :::warning
 

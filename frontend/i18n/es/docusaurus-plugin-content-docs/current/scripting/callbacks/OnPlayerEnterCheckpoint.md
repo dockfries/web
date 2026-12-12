@@ -37,7 +37,7 @@ public OnPlayerEnterCheckpoint(playerid)
 
 ## Conviene saber
 
-<NoteNPCCallbacksES />
+<NoteNPCCallbacks />
 
 ## Callbacks Relacionados
 

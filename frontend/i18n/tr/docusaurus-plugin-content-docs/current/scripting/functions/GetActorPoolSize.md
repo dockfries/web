@@ -5,7 +5,7 @@ description: Sunucuda oluşturulan en yüksek aktör ID'sini kontrol etme.
 tags: ["actor"]
 ---
 
-<VersionWarnTR version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## Açıklama
 

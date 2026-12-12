@@ -5,7 +5,7 @@ description: Oyuncunun baktığı aktörün (herhangi bir aktörün) ID'sini çe
 tags: ["player", "camera", "actor"]
 ---
 
-<VersionWarnTR version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## Açıklama
 

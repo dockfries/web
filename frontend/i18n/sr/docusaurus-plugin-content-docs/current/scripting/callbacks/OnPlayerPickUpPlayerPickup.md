@@ -5,7 +5,7 @@ description: Овај повратни позив се позива када и�
 tags: ["player", "pickup", "playerpickup"]
 ---
 
-<VersionWarnSR name='повратна функција' version='omp v1.1.0.2612' />
+<VersionWarn name='callback' version='omp v1.1.0.2612' />
 
 ## Опис
 

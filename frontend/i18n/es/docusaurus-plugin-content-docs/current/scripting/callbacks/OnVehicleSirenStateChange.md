@@ -4,7 +4,7 @@ description: Este callback se llama cuando la sirena de un vehículo es alternad
 tags: ["vehicle"]
 ---
 
-<VersionWarnES name='callback' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 
 ## Descripción
 

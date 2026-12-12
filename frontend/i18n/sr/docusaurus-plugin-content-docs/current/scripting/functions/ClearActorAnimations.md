@@ -5,7 +5,7 @@ description: Прекине све анимације активне на акт
 tags: ["actor"]
 ---
 
-<VersionWarnSR version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## Опис
 

@@ -5,7 +5,7 @@ description: Bu geri çağırma, bir oyuncu bir NPC'ye hasar verdiğinde çağı
 tags: ["player", "actor"]
 ---
 
-<VersionWarnTR name='callback' version='SA-MP 0.3.7' />
+<VersionWarn name='callback' version='SA-MP 0.3.7' />
 
 ## Açıklama
 

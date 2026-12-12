@@ -5,7 +5,7 @@ description: Aktörün sanal dünya değerini kontrol etme.
 tags: ["actor"]
 ---
 
-<VersionWarnTR version='SA-MP 0.3.7' />
+<VersionWarn version='SA-MP 0.3.7' />
 
 ## Açıklama
 

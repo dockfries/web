@@ -35,7 +35,7 @@ public OnPlayerText(playerid, text[])
 
 ## خوب است بدانید
 
-<NoteNPCCallbacksFA />
+<NoteNPCCallbacks />
 
 :::tip
 

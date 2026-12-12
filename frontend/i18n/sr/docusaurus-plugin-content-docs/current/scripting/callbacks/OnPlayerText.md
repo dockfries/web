@@ -32,7 +32,7 @@ public OnPlayerText(playerid, text[])
 
 ## Добро је знати
 
-<NoteNPCCallbacksSR />
+<NoteNPCCallbacks />
 
 ## Повезане повратне функције
 
